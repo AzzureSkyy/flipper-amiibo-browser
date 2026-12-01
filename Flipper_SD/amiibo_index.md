@@ -760,10 +760,10 @@
 - Tears_of_the_Kingdom / Tulin `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Tears_of_the_Kingdom/Tulin.nfc`
 - Tears_of_the_Kingdom / Yunobo `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Tears_of_the_Kingdom/Yunobo.nfc`
 - Tears_of_the_Kingdom / Zelda_TotK `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Tears_of_the_Kingdom/Zelda_TotK.nfc`
-- The_Legend_of_Zelda / 8_Bit_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/The_Legend_of_Zelda/8_Bit_Link.nfc`
+- The_Legend_of_Zelda / 8_Bit_Link_30th_Anniversary `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/The_Legend_of_Zelda/8_Bit_Link_30th_Anniversary.nfc`
 - The_Wind_Waker / Toon_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/The_Wind_Waker/Toon_Link.nfc`
-- The_Wind_Waker / Wind_Waker_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/The_Wind_Waker/Wind_Waker_Link.nfc`
-- The_Wind_Waker / Wind_Waker_Zelda `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/The_Wind_Waker/Wind_Waker_Zelda.nfc`
+- The_Wind_Waker / Wind_Waker_Link_30th_Anniversary `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/The_Wind_Waker/Wind_Waker_Link_30th_Anniversary.nfc`
+- The_Wind_Waker / Wind_Waker_Zelda_30th_Anniversary `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/The_Wind_Waker/Wind_Waker_Zelda_30th_Anniversary.nfc`
 - Twilight_Princess / Link_Twilight_Princess `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Twilight_Princess/Link_Twilight_Princess.nfc`
 - Twilight_Princess / Wolf_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Twilight_Princess/Wolf_Link.nfc`
 - Twilight_Princess / Wolf_Link_20_Heart `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Twilight_Princess/Wolf_Link_20_Heart.nfc`
@@ -1071,8 +1071,6 @@
 - My_Mario_Wooden_Blocks / Tsumiki_Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/My_Mario_Wooden_Blocks/Tsumiki_Yoshi.nfc`
 - Super_Mario_3D_World / Cat_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_3D_World/Cat_Mario.nfc`
 - Super_Mario_3D_World / Cat_Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_3D_World/Cat_Peach.nfc`
-- Super_Mario_Bros / 30th_Mario_Classic `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/30th_Mario_Classic.nfc`
-- Super_Mario_Bros / 30th_Mario_Modern `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/30th_Mario_Modern.nfc`
 - Super_Mario_Bros / Bowser `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Bowser.nfc`
 - Super_Mario_Bros / Bowser_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Bowser_(Super_Smash_Bros).nfc`
 - Super_Mario_Bros / Goomba `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Goomba.nfc`
@@ -1081,9 +1079,11 @@
 - Super_Mario_Bros / Luigi_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Luigi_(Super_Smash_Bros).nfc`
 - Super_Mario_Bros / Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario.nfc`
 - Super_Mario_Bros / Mario_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_(Super_Smash_Bros).nfc`
-- Super_Mario_Bros / Mario_Classic_Colors_Anniversary `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Classic_Colors_Anniversary.nfc`
+- Super_Mario_Bros / Mario_Classic_8_Bit_30th_Anniversary `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Classic_8_Bit_30th_Anniversary.nfc`
+- Super_Mario_Bros / Mario_Classic_Colors_30th_Anniversary `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Classic_Colors_30th_Anniversary.nfc`
 - Super_Mario_Bros / Mario_Gold_Edition `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Gold_Edition.nfc`
-- Super_Mario_Bros / Mario_Modern_Colors_Anniversary `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Modern_Colors_Anniversary.nfc`
+- Super_Mario_Bros / Mario_Modern_8_Bit_30th_Anniversary `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Modern_8_Bit_30th_Anniversary.nfc`
+- Super_Mario_Bros / Mario_Modern_Colors_30th_Anniversary `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Modern_Colors_30th_Anniversary.nfc`
 - Super_Mario_Bros / Mario_Silver_Edition `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Silver_Edition.nfc`
 - Super_Mario_Bros / Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Peach.nfc`
 - Super_Mario_Bros / Peach_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Peach_(Super_Smash_Bros).nfc`
