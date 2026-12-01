@@ -40,6 +40,11 @@ The `.nfc` files in `Flipper_SD/nfc/Amiibo/By_Game` are cleaned: comment lines r
 the standard 135 NTAG215 pages, and previous-owner data and write counters wiped so they can be
 registered fresh on a console.
 
+The library is sorted by the game each figure comes from (e.g. `Legend_of_Zelda/Twilight_Princess`,
+`Super_Mario/Super_Mario_Odyssey`, `Splatoon/Splatoon_3`), not by release series. Where a figure
+works in more than one game it is duplicated: every Smash Bros. fighter is in `Super_Smash_Bros`
+and also copied (as `<Name>_(Super_Smash_Bros)`) into the folder of the game it originates from.
+
 ## Contents
 - `FlipperApp/amiibo_browser/` - app source (`amiibo_browser.c`, `application.fam`) and built `.fap` in `dist/`.
 - `Flipper_SD/` - ready-to-copy SD card layout:

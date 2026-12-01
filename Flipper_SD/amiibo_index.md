@@ -1,6 +1,6 @@
-# Amiibo Library (1070 files)
+# Amiibo Library (1157 files)
 
-## Animal_Crossing (616)
+## Animal_Crossing (618)
 - Amiibo_Cards/Amiibo_Festival / AC_AF1_Stitches `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Cards/Amiibo_Festival/AC_AF1_Stitches.nfc`
 - Amiibo_Cards/Amiibo_Festival / AC_AF2_Rosie `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Cards/Amiibo_Festival/AC_AF2_Rosie.nfc`
 - Amiibo_Cards/Amiibo_Festival / AC_AF3_Goldie `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Cards/Amiibo_Festival/AC_AF3_Goldie.nfc`
@@ -515,6 +515,7 @@
 - Amiibo_Figures / Cyrrus `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Figures/Cyrrus.nfc`
 - Amiibo_Figures / Digby `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Figures/Digby.nfc`
 - Amiibo_Figures / Isabelle `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Figures/Isabelle.nfc`
+- Amiibo_Figures / Isabelle_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Figures/Isabelle_(Super_Smash_Bros).nfc`
 - Amiibo_Figures / Kapp_n `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Figures/Kapp_n.nfc`
 - Amiibo_Figures / Kicks `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Figures/Kicks.nfc`
 - Amiibo_Figures / KK_Slider `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Figures/KK_Slider.nfc`
@@ -526,6 +527,7 @@
 - Amiibo_Figures / Summertime_Isabelle `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Figures/Summertime_Isabelle.nfc`
 - Amiibo_Figures / Timmy_Tommy `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Figures/Timmy_Tommy.nfc`
 - Amiibo_Figures / Tom_Nook `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Figures/Tom_Nook.nfc`
+- Amiibo_Figures / Villager_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Amiibo_Figures/Villager_(Super_Smash_Bros).nfc`
 - Happy_Home_Designer_Items / HHD_Items_01 `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Happy_Home_Designer_Items/HHD_Items_01.nfc`
 - Happy_Home_Designer_Items / HHD_Items_02 `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Happy_Home_Designer_Items/HHD_Items_02.nfc`
 - Happy_Home_Designer_Items / HHD_Items_03 `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Happy_Home_Designer_Items/HHD_Items_03.nfc`
@@ -618,31 +620,88 @@
 - Happy_Home_Designer_Items / HHD_Items_90 `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Happy_Home_Designer_Items/HHD_Items_90.nfc`
 - Happy_Home_Designer_Items / HHD_Items_91 `/ext/nfc/Amiibo/By_Game/Animal_Crossing/Happy_Home_Designer_Items/HHD_Items_91.nfc`
 
+## ARMS (1)
+- Min_Min_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/ARMS/Min_Min_(Super_Smash_Bros).nfc`
+
+## Banjo_Kazooie (1)
+- Banjo_Kazooie_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Banjo_Kazooie/Banjo_Kazooie_(Super_Smash_Bros).nfc`
+
+## Bayonetta (2)
+- Bayonetta_Player_1_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Bayonetta/Bayonetta_Player_1_(Super_Smash_Bros).nfc`
+- Bayonetta_Player_2_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Bayonetta/Bayonetta_Player_2_(Super_Smash_Bros).nfc`
+
 ## Box_boy_Amiibo (1)
 - Qbby `/ext/nfc/Amiibo/By_Game/Box_boy_Amiibo/Qbby.nfc`
 
-## Chibi_Robo_Amiibo (1)
+## Castlevania (2)
+- Castlevania / Simon_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Castlevania/Castlevania/Simon_(Super_Smash_Bros).nfc`
+- Symphony_of_the_Night / Richter_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Castlevania/Symphony_of_the_Night/Richter_(Super_Smash_Bros).nfc`
+
+## Chibi_Robo_Amiibo (2)
 - Chibi_Robo `/ext/nfc/Amiibo/By_Game/Chibi_Robo_Amiibo/Chibi_Robo.nfc`
+- Chibi_Robo_2 `/ext/nfc/Amiibo/By_Game/Chibi_Robo_Amiibo/Chibi_Robo_2.nfc`
+
+## Classic_Nintendo (5)
+- Duck_Hunt / Duck_Hunt_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Classic_Nintendo/Duck_Hunt/Duck_Hunt_(Super_Smash_Bros).nfc`
+- Game_and_Watch / Mr_Game_Watch_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Classic_Nintendo/Game_and_Watch/Mr_Game_Watch_(Super_Smash_Bros).nfc`
+- Ice_Climber / Ice_Climbers_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Classic_Nintendo/Ice_Climber/Ice_Climbers_(Super_Smash_Bros).nfc`
+- R_O_B / ROB_Famicom_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Classic_Nintendo/R_O_B/ROB_Famicom_(Super_Smash_Bros).nfc`
+- R_O_B / ROB_NES_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Classic_Nintendo/R_O_B/ROB_NES_(Super_Smash_Bros).nfc`
 
 ## Dark_Souls_Amiibo (1)
 - Solaire_of_Astora `/ext/nfc/Amiibo/By_Game/Dark_Souls_Amiibo/Solaire_of_Astora.nfc`
 
-## Detective_Pikachu_Amiibo (1)
-- Detective_Pikachu `/ext/nfc/Amiibo/By_Game/Detective_Pikachu_Amiibo/Detective_Pikachu.nfc`
-
 ## Diablo_Amiibo (1)
 - Loot_Goblin `/ext/nfc/Amiibo/By_Game/Diablo_Amiibo/Loot_Goblin.nfc`
 
-## Donkey_Kong_Bananza_Amiibo (1)
-- Donkey_Kong_and_Pauline `/ext/nfc/Amiibo/By_Game/Donkey_Kong_Bananza_Amiibo/Donkey_Kong_and_Pauline.nfc`
+## Donkey_Kong (6)
+- Donkey_Kong_Bananza / Donkey_Kong_and_Pauline `/ext/nfc/Amiibo/By_Game/Donkey_Kong/Donkey_Kong_Bananza/Donkey_Kong_and_Pauline.nfc`
+- Donkey_Kong_Country / Diddy_Kong `/ext/nfc/Amiibo/By_Game/Donkey_Kong/Donkey_Kong_Country/Diddy_Kong.nfc`
+- Donkey_Kong_Country / Diddy_Kong_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Donkey_Kong/Donkey_Kong_Country/Diddy_Kong_(Super_Smash_Bros).nfc`
+- Donkey_Kong_Country / Donkey_Kong `/ext/nfc/Amiibo/By_Game/Donkey_Kong/Donkey_Kong_Country/Donkey_Kong.nfc`
+- Donkey_Kong_Country / Donkey_Kong_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Donkey_Kong/Donkey_Kong_Country/Donkey_Kong_(Super_Smash_Bros).nfc`
+- Donkey_Kong_Country / King_K_Rool_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Donkey_Kong/Donkey_Kong_Country/King_K_Rool_(Super_Smash_Bros).nfc`
 
-## Fire_Emblem (4)
-- Alm `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Alm.nfc`
-- Celica `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Celica.nfc`
-- Chrom `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Chrom.nfc`
-- Tiki `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Tiki.nfc`
+## Dragon_Quest (1)
+- Hero_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Dragon_Quest/Hero_(Super_Smash_Bros).nfc`
 
-## Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards (6)
+## EarthBound (2)
+- EarthBound / Ness_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/EarthBound/EarthBound/Ness_(Super_Smash_Bros).nfc`
+- Mother_3 / Lucas_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/EarthBound/Mother_3/Lucas_(Super_Smash_Bros).nfc`
+
+## F_Zero (1)
+- Captain_Falcon_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/F_Zero/Captain_Falcon_(Super_Smash_Bros).nfc`
+
+## Fatal_Fury (1)
+- Terry_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Fatal_Fury/Terry_(Super_Smash_Bros).nfc`
+
+## Final_Fantasy_VII (3)
+- Cloud_Player_1_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Final_Fantasy_VII/Cloud_Player_1_(Super_Smash_Bros).nfc`
+- Cloud_Player_2_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Final_Fantasy_VII/Cloud_Player_2_(Super_Smash_Bros).nfc`
+- Sephiroth_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Final_Fantasy_VII/Sephiroth_(Super_Smash_Bros).nfc`
+
+## Fire_Emblem (13)
+- Awakening / Chrom `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Awakening/Chrom.nfc`
+- Awakening / Chrom_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Awakening/Chrom_(Super_Smash_Bros).nfc`
+- Awakening / Lucina_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Awakening/Lucina_(Super_Smash_Bros).nfc`
+- Awakening / Robin_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Awakening/Robin_(Super_Smash_Bros).nfc`
+- Awakening / Tiki `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Awakening/Tiki.nfc`
+- Echoes_Shadows_of_Valentia / Alm `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Echoes_Shadows_of_Valentia/Alm.nfc`
+- Echoes_Shadows_of_Valentia / Celica `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Echoes_Shadows_of_Valentia/Celica.nfc`
+- Fates / Corrin_Player_1_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Fates/Corrin_Player_1_(Super_Smash_Bros).nfc`
+- Fates / Corrin_Player_2_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Fates/Corrin_Player_2_(Super_Smash_Bros).nfc`
+- Path_of_Radiance / Ike_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Path_of_Radiance/Ike_(Super_Smash_Bros).nfc`
+- Shadow_Dragon_and_the_Blade_of_Light / Marth_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Shadow_Dragon_and_the_Blade_of_Light/Marth_(Super_Smash_Bros).nfc`
+- The_Binding_Blade / Roy_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Fire_Emblem/The_Binding_Blade/Roy_(Super_Smash_Bros).nfc`
+- Three_Houses / Byleth_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Fire_Emblem/Three_Houses/Byleth_(Super_Smash_Bros).nfc`
+
+## Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards (12)
+- Alt_Dumps / Daijobu `/ext/nfc/Amiibo/By_Game/Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards/Alt_Dumps/Daijobu.nfc`
+- Alt_Dumps / Ganda `/ext/nfc/Amiibo/By_Game/Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards/Alt_Dumps/Ganda.nfc`
+- Alt_Dumps / Hayakawa `/ext/nfc/Amiibo/By_Game/Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards/Alt_Dumps/Hayakawa.nfc`
+- Alt_Dumps / Ikari `/ext/nfc/Amiibo/By_Game/Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards/Alt_Dumps/Ikari.nfc`
+- Alt_Dumps / Pawapuro `/ext/nfc/Amiibo/By_Game/Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards/Alt_Dumps/Pawapuro.nfc`
+- Alt_Dumps / Yabe `/ext/nfc/Amiibo/By_Game/Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards/Alt_Dumps/Yabe.nfc`
 - JPPB_01_Pawapuro `/ext/nfc/Amiibo/By_Game/Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards/JPPB_01_Pawapuro.nfc`
 - JPPB_02_Ikari `/ext/nfc/Amiibo/By_Game/Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards/JPPB_02_Ikari.nfc`
 - JPPB_03_Yabe `/ext/nfc/Amiibo/By_Game/Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards/JPPB_03_Yabe.nfc`
@@ -650,39 +709,45 @@
 - JPPB_05_Ganda `/ext/nfc/Amiibo/By_Game/Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards/JPPB_05_Ganda.nfc`
 - JPPB_06_Daijobu `/ext/nfc/Amiibo/By_Game/Jikkyou_Powerful_Pro_Baseball_Amiibo_Cards/JPPB_06_Daijobu.nfc`
 
-## Kellogs_Amiibo (1)
+## Kellogs_Amiibo (2)
 - Delicious_Amiibo `/ext/nfc/Amiibo/By_Game/Kellogs_Amiibo/Delicious_Amiibo.nfc`
+- SuperMarioCereal `/ext/nfc/Amiibo/By_Game/Kellogs_Amiibo/SuperMarioCereal.nfc`
 
-## Kirby (4)
-- King_Dedede `/ext/nfc/Amiibo/By_Game/Kirby/King_Dedede.nfc`
-- Kirby `/ext/nfc/Amiibo/By_Game/Kirby/Kirby.nfc`
-- Meta_Knight `/ext/nfc/Amiibo/By_Game/Kirby/Meta_Knight.nfc`
-- Waddle_Dee `/ext/nfc/Amiibo/By_Game/Kirby/Waddle_Dee.nfc`
+## Kid_Icarus (3)
+- Kid_Icarus / Palutena_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Kid_Icarus/Kid_Icarus/Palutena_(Super_Smash_Bros).nfc`
+- Kid_Icarus / Pit_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Kid_Icarus/Kid_Icarus/Pit_(Super_Smash_Bros).nfc`
+- Kid_Icarus_Uprising / Dark_Pit_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Kid_Icarus/Kid_Icarus_Uprising/Dark_Pit_(Super_Smash_Bros).nfc`
+
+## Kingdom_Hearts (1)
+- Sora_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Kingdom_Hearts/Sora_(Super_Smash_Bros).nfc`
+
+## Kirby (7)
+- Kirby_s_Adventure / Meta_Knight `/ext/nfc/Amiibo/By_Game/Kirby/Kirby_s_Adventure/Meta_Knight.nfc`
+- Kirby_s_Adventure / Meta_Knight_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Kirby/Kirby_s_Adventure/Meta_Knight_(Super_Smash_Bros).nfc`
+- Kirby_s_Dream_Land / King_Dedede `/ext/nfc/Amiibo/By_Game/Kirby/Kirby_s_Dream_Land/King_Dedede.nfc`
+- Kirby_s_Dream_Land / King_Dedede_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Kirby/Kirby_s_Dream_Land/King_Dedede_(Super_Smash_Bros).nfc`
+- Kirby_s_Dream_Land / Kirby `/ext/nfc/Amiibo/By_Game/Kirby/Kirby_s_Dream_Land/Kirby.nfc`
+- Kirby_s_Dream_Land / Kirby_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Kirby/Kirby_s_Dream_Land/Kirby_(Super_Smash_Bros).nfc`
+- Kirby_s_Dream_Land / Waddle_Dee `/ext/nfc/Amiibo/By_Game/Kirby/Kirby_s_Dream_Land/Waddle_Dee.nfc`
 
 ## Legend_of_Zelda (38)
-- 30th_Anniversary / 8_Bit_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/30th_Anniversary/8_Bit_Link.nfc`
-- 30th_Anniversary / Wind_Waker_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/30th_Anniversary/Wind_Waker_Link.nfc`
-- 30th_Anniversary / Wind_Waker_Zelda `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/30th_Anniversary/Wind_Waker_Zelda.nfc`
-- BOTW / Bokoblin `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Bokoblin.nfc`
-- BOTW / Daruk `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Daruk.nfc`
-- BOTW / Ganondorf `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Ganondorf.nfc`
-- BOTW / Guardian `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Guardian.nfc`
-- BOTW / Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Link.nfc`
-- BOTW / Link_Archer `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Link_Archer.nfc`
-- BOTW / Link_Majora_s_Mask `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Link_Majora_s_Mask.nfc`
-- BOTW / Link_Rider `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Link_Rider.nfc`
-- BOTW / Link_Skyward_Sword `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Link_Skyward_Sword.nfc`
-- BOTW / Link_Twilight_Princess `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Link_Twilight_Princess.nfc`
-- BOTW / Mipha `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Mipha.nfc`
-- BOTW / Revali `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Revali.nfc`
-- BOTW / Toon_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Toon_Link.nfc`
-- BOTW / Urbosa `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Urbosa.nfc`
-- BOTW / Zelda `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Zelda.nfc`
-- BOTW / Zelda_Super_Smash_Bros `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/BOTW/Zelda_(Super_Smash_Bros).nfc`
+- Breath_of_the_Wild / Bokoblin `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Breath_of_the_Wild/Bokoblin.nfc`
+- Breath_of_the_Wild / Daruk `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Breath_of_the_Wild/Daruk.nfc`
+- Breath_of_the_Wild / Guardian `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Breath_of_the_Wild/Guardian.nfc`
+- Breath_of_the_Wild / Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Breath_of_the_Wild/Link.nfc`
+- Breath_of_the_Wild / Link_Archer `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Breath_of_the_Wild/Link_Archer.nfc`
+- Breath_of_the_Wild / Link_Rider `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Breath_of_the_Wild/Link_Rider.nfc`
+- Breath_of_the_Wild / Mipha `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Breath_of_the_Wild/Mipha.nfc`
+- Breath_of_the_Wild / Revali `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Breath_of_the_Wild/Revali.nfc`
+- Breath_of_the_Wild / Urbosa `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Breath_of_the_Wild/Urbosa.nfc`
+- Breath_of_the_Wild / Zelda `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Breath_of_the_Wild/Zelda.nfc`
 - Link_s_Awakening / Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Link_s_Awakening/Link.nfc`
+- Majora_s_Mask / Link_Majora_s_Mask `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Majora_s_Mask/Link_Majora_s_Mask.nfc`
+- Ocarina_of_Time / Ganondorf `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Ocarina_of_Time/Ganondorf.nfc`
 - Ocarina_of_Time / Ocarina_Of_Time_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Ocarina_of_Time/Ocarina_Of_Time_Link.nfc`
 - Ocarina_of_Time / Sheik `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Ocarina_of_Time/Sheik.nfc`
-- Ocarina_of_Time / Young_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Ocarina_of_Time/Young_Link_(Super_Smash_Bros).nfc`
+- Ocarina_of_Time / Young_Link_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Ocarina_of_Time/Young_Link_(Super_Smash_Bros).nfc`
+- Skyward_Sword_HD / Link_Skyward_Sword `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Skyward_Sword_HD/Link_Skyward_Sword.nfc`
 - Skyward_Sword_HD / Zelda_and_Loftwing `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Skyward_Sword_HD/Zelda_and_Loftwing.nfc`
 - Tears_of_the_Kingdom / Ganondorf_TotK `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Tears_of_the_Kingdom/Ganondorf_TotK.nfc`
 - Tears_of_the_Kingdom / Gerudo_King `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Tears_of_the_Kingdom/Gerudo_King.nfc`
@@ -695,112 +760,39 @@
 - Tears_of_the_Kingdom / Tulin `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Tears_of_the_Kingdom/Tulin.nfc`
 - Tears_of_the_Kingdom / Yunobo `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Tears_of_the_Kingdom/Yunobo.nfc`
 - Tears_of_the_Kingdom / Zelda_TotK `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Tears_of_the_Kingdom/Zelda_TotK.nfc`
+- The_Legend_of_Zelda / 8_Bit_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/The_Legend_of_Zelda/8_Bit_Link.nfc`
+- The_Wind_Waker / Toon_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/The_Wind_Waker/Toon_Link.nfc`
+- The_Wind_Waker / Wind_Waker_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/The_Wind_Waker/Wind_Waker_Link.nfc`
+- The_Wind_Waker / Wind_Waker_Zelda `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/The_Wind_Waker/Wind_Waker_Zelda.nfc`
+- Twilight_Princess / Link_Twilight_Princess `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Twilight_Princess/Link_Twilight_Princess.nfc`
 - Twilight_Princess / Wolf_Link `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Twilight_Princess/Wolf_Link.nfc`
 - Twilight_Princess / Wolf_Link_20_Heart `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Twilight_Princess/Wolf_Link_20_Heart.nfc`
 - Twilight_Princess / Wolf_Link_MAX_LEVEL `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Twilight_Princess/Wolf_Link_MAX_LEVEL.nfc`
+- Twilight_Princess / Zelda_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Legend_of_Zelda/Twilight_Princess/Zelda_(Super_Smash_Bros).nfc`
 
-## Mario_Sports_Superstars (90)
-- Baseball / Baby_Luigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Baby_Luigi.nfc`
-- Baseball / Baby_Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Baby_Mario.nfc`
-- Baseball / Birdo `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Birdo.nfc`
-- Baseball / Boo `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Boo.nfc`
-- Baseball / Bowser `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Bowser.nfc`
-- Baseball / Bowser_Jr `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Bowser_Jr.nfc`
-- Baseball / Daisy `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Daisy.nfc`
-- Baseball / Diddy_Kong `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Diddy_Kong.nfc`
-- Baseball / Donkey_Kong `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Donkey_Kong.nfc`
-- Baseball / Luigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Luigi.nfc`
-- Baseball / Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Mario.nfc`
-- Baseball / Metal_Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Metal_Mario.nfc`
-- Baseball / Peach `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Peach.nfc`
-- Baseball / Pink_Gold_Peach `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Pink_Gold_Peach.nfc`
-- Baseball / Rosalina `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Rosalina.nfc`
-- Baseball / Waluigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Waluigi.nfc`
-- Baseball / Wario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Wario.nfc`
-- Baseball / Yoshi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Baseball/Yoshi.nfc`
-- Golf / Baby_Luigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Baby_Luigi.nfc`
-- Golf / Baby_Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Baby_Mario.nfc`
-- Golf / Birdo `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Birdo.nfc`
-- Golf / Boo `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Boo.nfc`
-- Golf / Bowser `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Bowser.nfc`
-- Golf / Bowser_Jr `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Bowser_Jr.nfc`
-- Golf / Daisy `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Daisy.nfc`
-- Golf / Diddy_Kong `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Diddy_Kong.nfc`
-- Golf / Donkey_Kong `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Donkey_Kong.nfc`
-- Golf / Luigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Luigi.nfc`
-- Golf / Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Mario.nfc`
-- Golf / Metal_Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Metal_Mario.nfc`
-- Golf / Peach `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Peach.nfc`
-- Golf / Pink_Gold_Peach `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Pink_Gold_Peach.nfc`
-- Golf / Rosalina `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Rosalina.nfc`
-- Golf / Waluigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Waluigi.nfc`
-- Golf / Wario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Wario.nfc`
-- Golf / Yoshi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Golf/Yoshi.nfc`
-- Horse_Racing / Baby_Luigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Baby_Luigi.nfc`
-- Horse_Racing / Baby_Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Baby_Mario.nfc`
-- Horse_Racing / Birdo `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Birdo.nfc`
-- Horse_Racing / Boo `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Boo.nfc`
-- Horse_Racing / Bowser `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Bowser.nfc`
-- Horse_Racing / Bowser_Jr `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Bowser_Jr.nfc`
-- Horse_Racing / Daisy `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Daisy.nfc`
-- Horse_Racing / Diddy_Kong `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Diddy_Kong.nfc`
-- Horse_Racing / Donkey_Kong `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Donkey_Kong.nfc`
-- Horse_Racing / Luigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Luigi.nfc`
-- Horse_Racing / Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Mario.nfc`
-- Horse_Racing / Metal_Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Metal_Mario.nfc`
-- Horse_Racing / Peach `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Peach.nfc`
-- Horse_Racing / Pink_Gold_Peach `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Pink_Gold_Peach.nfc`
-- Horse_Racing / Rosalina `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Rosalina.nfc`
-- Horse_Racing / Waluigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Waluigi.nfc`
-- Horse_Racing / Wario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Wario.nfc`
-- Horse_Racing / Yoshi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Horse_Racing/Yoshi.nfc`
-- Soccer / Baby_Luigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Baby_Luigi.nfc`
-- Soccer / Baby_Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Baby_Mario.nfc`
-- Soccer / Birdo `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Birdo.nfc`
-- Soccer / Boo `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Boo.nfc`
-- Soccer / Bowser `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Bowser.nfc`
-- Soccer / Bowser_Jr `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Bowser_Jr.nfc`
-- Soccer / Daisy `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Daisy.nfc`
-- Soccer / Diddy_Kong `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Diddy_Kong.nfc`
-- Soccer / Donkey_Kong `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Donkey_Kong.nfc`
-- Soccer / Luigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Luigi.nfc`
-- Soccer / Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Mario.nfc`
-- Soccer / Metal_Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Metal_Mario.nfc`
-- Soccer / Peach `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Peach.nfc`
-- Soccer / Pink_Gold_Peach `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Pink_Gold_Peach.nfc`
-- Soccer / Rosalina `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Rosalina.nfc`
-- Soccer / Waluigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Waluigi.nfc`
-- Soccer / Wario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Wario.nfc`
-- Soccer / Yoshi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Soccer/Yoshi.nfc`
-- Tennis / Baby_Luigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Baby_Luigi.nfc`
-- Tennis / Baby_Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Baby_Mario.nfc`
-- Tennis / Birdo `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Birdo.nfc`
-- Tennis / Boo `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Boo.nfc`
-- Tennis / Bowser `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Bowser.nfc`
-- Tennis / Bowser_Jr `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Bowser_Jr.nfc`
-- Tennis / Daisy `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Daisy.nfc`
-- Tennis / Diddy_Kong `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Diddy_Kong.nfc`
-- Tennis / Donkey_Kong `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Donkey_Kong.nfc`
-- Tennis / Luigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Luigi.nfc`
-- Tennis / Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Mario.nfc`
-- Tennis / Metal_Mario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Metal_Mario.nfc`
-- Tennis / Peach `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Peach.nfc`
-- Tennis / Pink_Gold_Peach `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Pink_Gold_Peach.nfc`
-- Tennis / Rosalina `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Rosalina.nfc`
-- Tennis / Waluigi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Waluigi.nfc`
-- Tennis / Wario `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Wario.nfc`
-- Tennis / Yoshi `/ext/nfc/Amiibo/By_Game/Mario_Sports_Superstars/Tennis/Yoshi.nfc`
-
-## Mega_Man_Amiibo (1)
+## Mega_Man_Amiibo (3)
 - Mega_Man `/ext/nfc/Amiibo/By_Game/Mega_Man_Amiibo/Mega_Man.nfc`
+- Mega_Man_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Mega_Man_Amiibo/Mega_Man_(Super_Smash_Bros).nfc`
+- Mega_Man_Golden_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Mega_Man_Amiibo/Mega_Man_Golden_(Super_Smash_Bros).nfc`
 
-## Metroid (6)
+## Metal_Gear_Solid (1)
+- Snake_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Metal_Gear_Solid/Snake_(Super_Smash_Bros).nfc`
+
+## Metroid (10)
+- Metroid / Ridley_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Metroid/Metroid/Ridley_(Super_Smash_Bros).nfc`
+- Metroid / Samus_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Metroid/Metroid/Samus_(Super_Smash_Bros).nfc`
 - Metroid_Dread / EMMI `/ext/nfc/Amiibo/By_Game/Metroid/Metroid_Dread/EMMI.nfc`
 - Metroid_Dread / Samus `/ext/nfc/Amiibo/By_Game/Metroid/Metroid_Dread/Samus.nfc`
+- Metroid_Prime_2_Echoes / Dark_Samus_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Metroid/Metroid_Prime_2_Echoes/Dark_Samus_(Super_Smash_Bros).nfc`
 - Metroid_Prime_4 / Samus_and_Vi_O_La `/ext/nfc/Amiibo/By_Game/Metroid/Metroid_Prime_4/Samus_and_Vi_O_La.nfc`
 - Metroid_Prime_4 / Sylux `/ext/nfc/Amiibo/By_Game/Metroid/Metroid_Prime_4/Sylux.nfc`
 - Metroid_Samus_Returns / Metroid `/ext/nfc/Amiibo/By_Game/Metroid/Metroid_Samus_Returns/Metroid.nfc`
 - Metroid_Samus_Returns / Samus_Aran `/ext/nfc/Amiibo/By_Game/Metroid/Metroid_Samus_Returns/Samus_Aran.nfc`
+- Metroid_Zero_Mission / Zero_Suit_Samus_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Metroid/Metroid_Zero_Mission/Zero_Suit_Samus_(Super_Smash_Bros).nfc`
+
+## Minecraft (2)
+- Alex_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Minecraft/Alex_(Super_Smash_Bros).nfc`
+- Steve_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Minecraft/Steve_(Super_Smash_Bros).nfc`
 
 ## Monster_Hunter (20)
 - MH_Rise / Magnamalo `/ext/nfc/Amiibo/By_Game/Monster_Hunter/MH_Rise/Magnamalo.nfc`
@@ -824,60 +816,46 @@
 - MHR_Sunbreak / Palamute_Canyne_Malzeno_X `/ext/nfc/Amiibo/By_Game/Monster_Hunter/MHR_Sunbreak/Palamute_Canyne_Malzeno_X.nfc`
 - MHR_Sunbreak / Palico_Felyne_Malzeno_X `/ext/nfc/Amiibo/By_Game/Monster_Hunter/MHR_Sunbreak/Palico_Felyne_Malzeno_X.nfc`
 
-## My_Mario_Amiibo (4)
-- Tsumiki_Luigi `/ext/nfc/Amiibo/By_Game/My_Mario_Amiibo/Tsumiki_Luigi.nfc`
-- Tsumiki_Mario `/ext/nfc/Amiibo/By_Game/My_Mario_Amiibo/Tsumiki_Mario.nfc`
-- Tsumiki_Peach `/ext/nfc/Amiibo/By_Game/My_Mario_Amiibo/Tsumiki_Peach.nfc`
-- Tsumiki_Yoshi `/ext/nfc/Amiibo/By_Game/My_Mario_Amiibo/Tsumiki_Yoshi.nfc`
+## Pac_Man (1)
+- Pac_Man_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pac_Man/Pac_Man_(Super_Smash_Bros).nfc`
 
-## Other (2)
-- Chibi_Robo `/ext/nfc/Amiibo/By_Game/Other/Chibi_Robo.nfc`
-- Shovel_Knight `/ext/nfc/Amiibo/By_Game/Other/Shovel_Knight.nfc`
+## Persona_5 (1)
+- Joker_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Persona_5/Joker_(Super_Smash_Bros).nfc`
 
-## Pikmin_Amiibo (1)
+## Pikmin_Amiibo (2)
+- Olimar_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pikmin_Amiibo/Olimar_(Super_Smash_Bros).nfc`
 - Pikmin `/ext/nfc/Amiibo/By_Game/Pikmin_Amiibo/Pikmin.nfc`
 
-## Pokken_Tournament (1)
-- Shadow_Mewtwo `/ext/nfc/Amiibo/By_Game/Pokken_Tournament/Shadow_Mewtwo.nfc`
-
-## Power_Pros_Amiibo (6)
-- Daijobu `/ext/nfc/Amiibo/By_Game/Power_Pros_Amiibo/Daijobu.nfc`
-- Ganda `/ext/nfc/Amiibo/By_Game/Power_Pros_Amiibo/Ganda.nfc`
-- Hayakawa `/ext/nfc/Amiibo/By_Game/Power_Pros_Amiibo/Hayakawa.nfc`
-- Ikari `/ext/nfc/Amiibo/By_Game/Power_Pros_Amiibo/Ikari.nfc`
-- Pawapuro `/ext/nfc/Amiibo/By_Game/Power_Pros_Amiibo/Pawapuro.nfc`
-- Yabe `/ext/nfc/Amiibo/By_Game/Power_Pros_Amiibo/Yabe.nfc`
-
-## PowerUpBands (17)
-- Daisy `/ext/nfc/Amiibo/By_Game/PowerUpBands/Daisy.nfc`
-- Daisy_Power_Up_Band `/ext/nfc/Amiibo/By_Game/PowerUpBands/Daisy_Power_Up_Band.nfc`
-- Diddy_Kong_Power_Up_Band `/ext/nfc/Amiibo/By_Game/PowerUpBands/Diddy_Kong_Power_Up_Band.nfc`
-- Donkey_Kong_Power_Up_Band `/ext/nfc/Amiibo/By_Game/PowerUpBands/Donkey_Kong_Power_Up_Band.nfc`
-- Gold_Mario `/ext/nfc/Amiibo/By_Game/PowerUpBands/Gold_Mario.nfc`
-- Gold_Mario_Power_Up_Band `/ext/nfc/Amiibo/By_Game/PowerUpBands/Gold_Mario_Power_Up_Band.nfc`
-- Invicible_Mario_Power_Up_Band `/ext/nfc/Amiibo/By_Game/PowerUpBands/Invicible_Mario_Power_Up_Band.nfc`
-- Luigi `/ext/nfc/Amiibo/By_Game/PowerUpBands/Luigi.nfc`
-- Luigi_Power_Up_Band `/ext/nfc/Amiibo/By_Game/PowerUpBands/Luigi_Power_Up_Band.nfc`
-- Mario `/ext/nfc/Amiibo/By_Game/PowerUpBands/Mario.nfc`
-- Mario_Power_Up_Band `/ext/nfc/Amiibo/By_Game/PowerUpBands/Mario_Power_Up_Band.nfc`
-- Peach `/ext/nfc/Amiibo/By_Game/PowerUpBands/Peach.nfc`
-- Peach_Power_Up_Band `/ext/nfc/Amiibo/By_Game/PowerUpBands/Peach_Power_Up_Band.nfc`
-- Toad `/ext/nfc/Amiibo/By_Game/PowerUpBands/Toad.nfc`
-- Toad_Power_Up_Band `/ext/nfc/Amiibo/By_Game/PowerUpBands/Toad_Power_Up_Band.nfc`
-- Yoshi `/ext/nfc/Amiibo/By_Game/PowerUpBands/Yoshi.nfc`
-- Yoshi_Power_Up_Band `/ext/nfc/Amiibo/By_Game/PowerUpBands/Yoshi_Power_Up_Band.nfc`
+## Pokemon (13)
+- Detective_Pikachu / Detective_Pikachu `/ext/nfc/Amiibo/By_Game/Pokemon/Detective_Pikachu/Detective_Pikachu.nfc`
+- Pokemon_Diamond_and_Pearl / Lucario_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pokemon/Pokemon_Diamond_and_Pearl/Lucario_(Super_Smash_Bros).nfc`
+- Pokemon_Gold_and_Silver / Pichu_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pokemon/Pokemon_Gold_and_Silver/Pichu_(Super_Smash_Bros).nfc`
+- Pokemon_Red_and_Blue / Charizard_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pokemon/Pokemon_Red_and_Blue/Charizard_(Super_Smash_Bros).nfc`
+- Pokemon_Red_and_Blue / Ivysaur_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pokemon/Pokemon_Red_and_Blue/Ivysaur_(Super_Smash_Bros).nfc`
+- Pokemon_Red_and_Blue / Jigglypuff_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pokemon/Pokemon_Red_and_Blue/Jigglypuff_(Super_Smash_Bros).nfc`
+- Pokemon_Red_and_Blue / Mewtwo_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pokemon/Pokemon_Red_and_Blue/Mewtwo_(Super_Smash_Bros).nfc`
+- Pokemon_Red_and_Blue / Pikachu_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pokemon/Pokemon_Red_and_Blue/Pikachu_(Super_Smash_Bros).nfc`
+- Pokemon_Red_and_Blue / Pokemon_Trainer_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pokemon/Pokemon_Red_and_Blue/Pokemon_Trainer_(Super_Smash_Bros).nfc`
+- Pokemon_Red_and_Blue / Squirtle_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pokemon/Pokemon_Red_and_Blue/Squirtle_(Super_Smash_Bros).nfc`
+- Pokemon_Sun_and_Moon / Incineroar_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pokemon/Pokemon_Sun_and_Moon/Incineroar_(Super_Smash_Bros).nfc`
+- Pokemon_X_and_Y / Greninja_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Pokemon/Pokemon_X_and_Y/Greninja_(Super_Smash_Bros).nfc`
+- Pokken_Tournament / Shadow_Mewtwo `/ext/nfc/Amiibo/By_Game/Pokemon/Pokken_Tournament/Shadow_Mewtwo.nfc`
 
 ## Pragmata_Amiibo (1)
 - Diana `/ext/nfc/Amiibo/By_Game/Pragmata_Amiibo/Diana.nfc`
+
+## Punch_Out (1)
+- Little_Mac_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Punch_Out/Little_Mac_(Super_Smash_Bros).nfc`
 
 ## Resident_Evil_Amiibo (2)
 - Grace_Ashcroft `/ext/nfc/Amiibo/By_Game/Resident_Evil_Amiibo/Grace_Ashcroft.nfc`
 - Leon_S_Kennedy `/ext/nfc/Amiibo/By_Game/Resident_Evil_Amiibo/Leon_S_Kennedy.nfc`
 
-## Shovel_Knight_Amiibo (5)
+## Shovel_Knight_Amiibo (6)
 - King_Knight `/ext/nfc/Amiibo/By_Game/Shovel_Knight_Amiibo/King_Knight.nfc`
 - Plague_Knight `/ext/nfc/Amiibo/By_Game/Shovel_Knight_Amiibo/Plague_Knight.nfc`
 - Shovel_Knight `/ext/nfc/Amiibo/By_Game/Shovel_Knight_Amiibo/Shovel_Knight.nfc`
+- Shovel_Knight_2 `/ext/nfc/Amiibo/By_Game/Shovel_Knight_Amiibo/Shovel_Knight_2.nfc`
 - Shovel_Knight_Gold `/ext/nfc/Amiibo/By_Game/Shovel_Knight_Amiibo/Shovel_Knight_Gold.nfc`
 - Specter_Knight `/ext/nfc/Amiibo/By_Game/Shovel_Knight_Amiibo/Specter_Knight.nfc`
 
@@ -887,139 +865,270 @@
 - Dark_Donkey_Kong `/ext/nfc/Amiibo/By_Game/Skylanders/Dark_Donkey_Kong.nfc`
 - DK_Superchargers `/ext/nfc/Amiibo/By_Game/Skylanders/DK_Superchargers.nfc`
 
-## Splatoon (29)
-- Big_Man `/ext/nfc/Amiibo/By_Game/Splatoon/Big_Man.nfc`
-- Big_Man_Raiders `/ext/nfc/Amiibo/By_Game/Splatoon/Big_Man_Raiders.nfc`
-- Callie `/ext/nfc/Amiibo/By_Game/Splatoon/Callie.nfc`
-- Callie_Alterna `/ext/nfc/Amiibo/By_Game/Splatoon/Callie_Alterna.nfc`
-- Frye `/ext/nfc/Amiibo/By_Game/Splatoon/Frye.nfc`
-- Frye_Raiders `/ext/nfc/Amiibo/By_Game/Splatoon/Frye_Raiders.nfc`
-- Inkling_Boy `/ext/nfc/Amiibo/By_Game/Splatoon/Inkling_Boy.nfc`
-- Inkling_Boy_Green `/ext/nfc/Amiibo/By_Game/Splatoon/Inkling_Boy_Green.nfc`
-- Inkling_Boy_Purple `/ext/nfc/Amiibo/By_Game/Splatoon/Inkling_Boy_Purple.nfc`
-- Inkling_Girl `/ext/nfc/Amiibo/By_Game/Splatoon/Inkling_Girl.nfc`
-- Inkling_Girl_Green `/ext/nfc/Amiibo/By_Game/Splatoon/Inkling_Girl_Green.nfc`
-- Inkling_Girl_Neon_Pink `/ext/nfc/Amiibo/By_Game/Splatoon/Inkling_Girl_Neon_Pink.nfc`
-- Inkling_Squid `/ext/nfc/Amiibo/By_Game/Splatoon/Inkling_Squid.nfc`
-- Inkling_Squid_Neon_Purple `/ext/nfc/Amiibo/By_Game/Splatoon/Inkling_Squid_Neon_Purple.nfc`
-- Inkling_Squid_Orange `/ext/nfc/Amiibo/By_Game/Splatoon/Inkling_Squid_Orange.nfc`
-- Inkling_Yellow `/ext/nfc/Amiibo/By_Game/Splatoon/Inkling_Yellow.nfc`
-- Marie `/ext/nfc/Amiibo/By_Game/Splatoon/Marie.nfc`
-- Marie_Alterna `/ext/nfc/Amiibo/By_Game/Splatoon/Marie_Alterna.nfc`
-- Marina `/ext/nfc/Amiibo/By_Game/Splatoon/Marina.nfc`
-- Marina_Side_Order `/ext/nfc/Amiibo/By_Game/Splatoon/Marina_Side_Order.nfc`
-- Octoling_Blue `/ext/nfc/Amiibo/By_Game/Splatoon/Octoling_Blue.nfc`
-- Octoling_Boy `/ext/nfc/Amiibo/By_Game/Splatoon/Octoling_Boy.nfc`
-- Octoling_Girl `/ext/nfc/Amiibo/By_Game/Splatoon/Octoling_Girl.nfc`
-- Octoling_Octopus `/ext/nfc/Amiibo/By_Game/Splatoon/Octoling_Octopus.nfc`
-- Pearl `/ext/nfc/Amiibo/By_Game/Splatoon/Pearl.nfc`
-- Pearl_Side_Order `/ext/nfc/Amiibo/By_Game/Splatoon/Pearl_Side_Order.nfc`
-- Shiver `/ext/nfc/Amiibo/By_Game/Splatoon/Shiver.nfc`
-- Shiver_Raiders `/ext/nfc/Amiibo/By_Game/Splatoon/Shiver_Raiders.nfc`
-- Smallfry `/ext/nfc/Amiibo/By_Game/Splatoon/Smallfry.nfc`
+## Sonic_the_Hedgehog (1)
+- Sonic_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Sonic_the_Hedgehog/Sonic_(Super_Smash_Bros).nfc`
 
-## Street_Fighter_Amiibo (63)
-- Jamie `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Jamie.nfc`
-- Kimberly `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Kimberly.nfc`
-- Luke `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Luke.nfc`
-- Cards / 01_Luke `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/01_Luke.nfc`
-- Cards / 02_Jamie `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/02_Jamie.nfc`
-- Cards / 03_Manon `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/03_Manon.nfc`
-- Cards / 04_Kimberly `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/04_Kimberly.nfc`
-- Cards / 05_Marisa `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/05_Marisa.nfc`
-- Cards / 06_Lily `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/06_Lily.nfc`
-- Cards / 07_JP `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/07_JP.nfc`
-- Cards / 08_Juri `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/08_Juri.nfc`
-- Cards / 09_Dee_Jay `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/09_Dee_Jay.nfc`
-- Cards / 10_Cammy `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/10_Cammy.nfc`
-- Cards / 11_Ryu `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/11_Ryu.nfc`
-- Cards / 12_E_Honda `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/12_E_Honda.nfc`
-- Cards / 13_Blanka `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/13_Blanka.nfc`
-- Cards / 14_Guile `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/14_Guile.nfc`
-- Cards / 15_Ken `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/15_Ken.nfc`
-- Cards / 16_Chun_Li `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/16_Chun_Li.nfc`
-- Cards / 17_Zangief `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/17_Zangief.nfc`
-- Cards / 18_Dhalsim `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/18_Dhalsim.nfc`
-- Cards / 19_Rashid `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/19_Rashid.nfc`
-- Cards / 20_A_K_I `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/20_A_K_I.nfc`
-- Cards / 21_ED `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/21_ED.nfc`
-- Cards / 22_Akuma `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/22_Akuma.nfc`
-- Cards / 23_M_Bison `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/23_M_Bison.nfc`
-- Cards / 24_Terry `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/24_Terry.nfc`
-- Cards / 25_Mai `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/25_Mai.nfc`
-- Cards / 26_Elena `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/26_Elena.nfc`
-- Cards / 27_Sagat `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/27_Sagat.nfc`
-- Cards / 28_C_Viper `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/28_C_Viper.nfc`
-- Cards / 29_Alex `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/29_Alex.nfc`
-- Cards / 30_Ingrid `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/30_Ingrid.nfc`
-- Cards / 31_Luke `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/31_Luke.nfc`
-- Cards / 32_Jamie `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/32_Jamie.nfc`
-- Cards / 33_Manon `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/33_Manon.nfc`
-- Cards / 34_Kimberly `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/34_Kimberly.nfc`
-- Cards / 35_Marisa `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/35_Marisa.nfc`
-- Cards / 36_Lily `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/36_Lily.nfc`
-- Cards / 37_JP `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/37_JP.nfc`
-- Cards / 38_Juri `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/38_Juri.nfc`
-- Cards / 39_Dee_Jay `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/39_Dee_Jay.nfc`
-- Cards / 40_Cammy `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/40_Cammy.nfc`
-- Cards / 41_Ryu `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/41_Ryu.nfc`
-- Cards / 42_E_Honda `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/42_E_Honda.nfc`
-- Cards / 43_Blanka `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/43_Blanka.nfc`
-- Cards / 44_Guile `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/44_Guile.nfc`
-- Cards / 45_Ken `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/45_Ken.nfc`
-- Cards / 46_Chun_Li `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/46_Chun_Li.nfc`
-- Cards / 47_Zangief `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/47_Zangief.nfc`
-- Cards / 48_Dhalsim `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/48_Dhalsim.nfc`
-- Cards / 49_Rashid `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/49_Rashid.nfc`
-- Cards / 50_A_K_I `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/50_A_K_I.nfc`
-- Cards / 51_Ed `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/51_Ed.nfc`
-- Cards / 52_Akuma `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/52_Akuma.nfc`
-- Cards / 53_M_Bison `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/53_M_Bison.nfc`
-- Cards / 54_Terry `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/54_Terry.nfc`
-- Cards / 55_Mai `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/55_Mai.nfc`
-- Cards / 56_Elena `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/56_Elena.nfc`
-- Cards / 57_Sagat `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/57_Sagat.nfc`
-- Cards / 58_C_Viper `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/58_C_Viper.nfc`
-- Cards / 59_Alex `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/59_Alex.nfc`
-- Cards / 60_Ingrid `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Cards/60_Ingrid.nfc`
+## Splatoon (30)
+- Splatoon / Callie `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon/Callie.nfc`
+- Splatoon / Inkling_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon/Inkling_(Super_Smash_Bros).nfc`
+- Splatoon / Inkling_Boy `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon/Inkling_Boy.nfc`
+- Splatoon / Inkling_Boy_Purple `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon/Inkling_Boy_Purple.nfc`
+- Splatoon / Inkling_Girl `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon/Inkling_Girl.nfc`
+- Splatoon / Inkling_Girl_Green `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon/Inkling_Girl_Green.nfc`
+- Splatoon / Inkling_Squid `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon/Inkling_Squid.nfc`
+- Splatoon / Inkling_Squid_Orange `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon/Inkling_Squid_Orange.nfc`
+- Splatoon / Marie `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon/Marie.nfc`
+- Splatoon_2 / Inkling_Boy_Green `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_2/Inkling_Boy_Green.nfc`
+- Splatoon_2 / Inkling_Girl_Neon_Pink `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_2/Inkling_Girl_Neon_Pink.nfc`
+- Splatoon_2 / Inkling_Squid_Neon_Purple `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_2/Inkling_Squid_Neon_Purple.nfc`
+- Splatoon_2 / Marina `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_2/Marina.nfc`
+- Splatoon_2 / Octoling_Boy `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_2/Octoling_Boy.nfc`
+- Splatoon_2 / Octoling_Girl `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_2/Octoling_Girl.nfc`
+- Splatoon_2 / Octoling_Octopus `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_2/Octoling_Octopus.nfc`
+- Splatoon_2 / Pearl `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_2/Pearl.nfc`
+- Splatoon_3 / Big_Man `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Big_Man.nfc`
+- Splatoon_3 / Big_Man_Raiders `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Big_Man_Raiders.nfc`
+- Splatoon_3 / Callie_Alterna `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Callie_Alterna.nfc`
+- Splatoon_3 / Frye `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Frye.nfc`
+- Splatoon_3 / Frye_Raiders `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Frye_Raiders.nfc`
+- Splatoon_3 / Inkling_Yellow `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Inkling_Yellow.nfc`
+- Splatoon_3 / Marie_Alterna `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Marie_Alterna.nfc`
+- Splatoon_3 / Marina_Side_Order `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Marina_Side_Order.nfc`
+- Splatoon_3 / Octoling_Blue `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Octoling_Blue.nfc`
+- Splatoon_3 / Pearl_Side_Order `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Pearl_Side_Order.nfc`
+- Splatoon_3 / Shiver `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Shiver.nfc`
+- Splatoon_3 / Shiver_Raiders `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Shiver_Raiders.nfc`
+- Splatoon_3 / Smallfry `/ext/nfc/Amiibo/By_Game/Splatoon/Splatoon_3/Smallfry.nfc`
 
-## Super_Mario (29)
-- Boo `/ext/nfc/Amiibo/By_Game/Super_Mario/Boo.nfc`
-- Bowser `/ext/nfc/Amiibo/By_Game/Super_Mario/Bowser.nfc`
-- Bowser_Wedding `/ext/nfc/Amiibo/By_Game/Super_Mario/Bowser_Wedding.nfc`
-- Captain_Toad_and_Talking_Flower `/ext/nfc/Amiibo/By_Game/Super_Mario/Captain_Toad_and_Talking_Flower.nfc`
-- Cat_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Cat_Mario.nfc`
-- Cat_Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Cat_Peach.nfc`
-- Daisy `/ext/nfc/Amiibo/By_Game/Super_Mario/Daisy.nfc`
-- Diddy_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Diddy_Kong.nfc`
-- Donkey_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Donkey_Kong.nfc`
-- Elephant_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Elephant_Mario.nfc`
-- Goomba `/ext/nfc/Amiibo/By_Game/Super_Mario/Goomba.nfc`
-- Koopa_Troopa `/ext/nfc/Amiibo/By_Game/Super_Mario/Koopa_Troopa.nfc`
-- Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Luigi.nfc`
-- Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario.nfc`
-- Mario_and_Luma `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_and_Luma.nfc`
-- Mario_Classic_Colors_Anniversary `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Classic_Colors_Anniversary.nfc`
-- Mario_Gold_Edition `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Gold_Edition.nfc`
-- Mario_Modern_Colors_Anniversary `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Modern_Colors_Anniversary.nfc`
-- Mario_Silver_Edition `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Silver_Edition.nfc`
-- Mario_Wedding `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Wedding.nfc`
-- Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Peach.nfc`
-- Peach_Wedding `/ext/nfc/Amiibo/By_Game/Super_Mario/Peach_Wedding.nfc`
-- Poplin_and_Prince_Florian `/ext/nfc/Amiibo/By_Game/Super_Mario/Poplin_and_Prince_Florian.nfc`
-- Rosalina `/ext/nfc/Amiibo/By_Game/Super_Mario/Rosalina.nfc`
-- Rosalina_and_Lumas `/ext/nfc/Amiibo/By_Game/Super_Mario/Rosalina_and_Lumas.nfc`
-- Toad `/ext/nfc/Amiibo/By_Game/Super_Mario/Toad.nfc`
-- Waluigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Waluigi.nfc`
-- Wario `/ext/nfc/Amiibo/By_Game/Super_Mario/Wario.nfc`
-- Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Yoshi.nfc`
+## Star_Fox (3)
+- Star_Fox / Falco_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Star_Fox/Star_Fox/Falco_(Super_Smash_Bros).nfc`
+- Star_Fox / Fox_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Star_Fox/Star_Fox/Fox_(Super_Smash_Bros).nfc`
+- Star_Fox_64 / Wolf_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Star_Fox/Star_Fox_64/Wolf_(Super_Smash_Bros).nfc`
 
-## Super_Mario_30th (2)
-- 30th_Mario_Classic `/ext/nfc/Amiibo/By_Game/Super_Mario_30th/30th_Mario_Classic.nfc`
-- 30th_Mario_Modern `/ext/nfc/Amiibo/By_Game/Super_Mario_30th/30th_Mario_Modern.nfc`
+## Street_Fighter_Amiibo (65)
+- Street_Fighter_6/Cards / 01_Luke `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/01_Luke.nfc`
+- Street_Fighter_6/Cards / 02_Jamie `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/02_Jamie.nfc`
+- Street_Fighter_6/Cards / 03_Manon `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/03_Manon.nfc`
+- Street_Fighter_6/Cards / 04_Kimberly `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/04_Kimberly.nfc`
+- Street_Fighter_6/Cards / 05_Marisa `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/05_Marisa.nfc`
+- Street_Fighter_6/Cards / 06_Lily `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/06_Lily.nfc`
+- Street_Fighter_6/Cards / 07_JP `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/07_JP.nfc`
+- Street_Fighter_6/Cards / 08_Juri `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/08_Juri.nfc`
+- Street_Fighter_6/Cards / 09_Dee_Jay `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/09_Dee_Jay.nfc`
+- Street_Fighter_6/Cards / 10_Cammy `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/10_Cammy.nfc`
+- Street_Fighter_6/Cards / 11_Ryu `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/11_Ryu.nfc`
+- Street_Fighter_6/Cards / 12_E_Honda `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/12_E_Honda.nfc`
+- Street_Fighter_6/Cards / 13_Blanka `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/13_Blanka.nfc`
+- Street_Fighter_6/Cards / 14_Guile `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/14_Guile.nfc`
+- Street_Fighter_6/Cards / 15_Ken `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/15_Ken.nfc`
+- Street_Fighter_6/Cards / 16_Chun_Li `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/16_Chun_Li.nfc`
+- Street_Fighter_6/Cards / 17_Zangief `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/17_Zangief.nfc`
+- Street_Fighter_6/Cards / 18_Dhalsim `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/18_Dhalsim.nfc`
+- Street_Fighter_6/Cards / 19_Rashid `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/19_Rashid.nfc`
+- Street_Fighter_6/Cards / 20_A_K_I `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/20_A_K_I.nfc`
+- Street_Fighter_6/Cards / 21_ED `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/21_ED.nfc`
+- Street_Fighter_6/Cards / 22_Akuma `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/22_Akuma.nfc`
+- Street_Fighter_6/Cards / 23_M_Bison `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/23_M_Bison.nfc`
+- Street_Fighter_6/Cards / 24_Terry `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/24_Terry.nfc`
+- Street_Fighter_6/Cards / 25_Mai `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/25_Mai.nfc`
+- Street_Fighter_6/Cards / 26_Elena `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/26_Elena.nfc`
+- Street_Fighter_6/Cards / 27_Sagat `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/27_Sagat.nfc`
+- Street_Fighter_6/Cards / 28_C_Viper `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/28_C_Viper.nfc`
+- Street_Fighter_6/Cards / 29_Alex `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/29_Alex.nfc`
+- Street_Fighter_6/Cards / 30_Ingrid `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/30_Ingrid.nfc`
+- Street_Fighter_6/Cards / 31_Luke `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/31_Luke.nfc`
+- Street_Fighter_6/Cards / 32_Jamie `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/32_Jamie.nfc`
+- Street_Fighter_6/Cards / 33_Manon `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/33_Manon.nfc`
+- Street_Fighter_6/Cards / 34_Kimberly `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/34_Kimberly.nfc`
+- Street_Fighter_6/Cards / 35_Marisa `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/35_Marisa.nfc`
+- Street_Fighter_6/Cards / 36_Lily `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/36_Lily.nfc`
+- Street_Fighter_6/Cards / 37_JP `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/37_JP.nfc`
+- Street_Fighter_6/Cards / 38_Juri `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/38_Juri.nfc`
+- Street_Fighter_6/Cards / 39_Dee_Jay `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/39_Dee_Jay.nfc`
+- Street_Fighter_6/Cards / 40_Cammy `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/40_Cammy.nfc`
+- Street_Fighter_6/Cards / 41_Ryu `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/41_Ryu.nfc`
+- Street_Fighter_6/Cards / 42_E_Honda `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/42_E_Honda.nfc`
+- Street_Fighter_6/Cards / 43_Blanka `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/43_Blanka.nfc`
+- Street_Fighter_6/Cards / 44_Guile `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/44_Guile.nfc`
+- Street_Fighter_6/Cards / 45_Ken `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/45_Ken.nfc`
+- Street_Fighter_6/Cards / 46_Chun_Li `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/46_Chun_Li.nfc`
+- Street_Fighter_6/Cards / 47_Zangief `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/47_Zangief.nfc`
+- Street_Fighter_6/Cards / 48_Dhalsim `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/48_Dhalsim.nfc`
+- Street_Fighter_6/Cards / 49_Rashid `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/49_Rashid.nfc`
+- Street_Fighter_6/Cards / 50_A_K_I `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/50_A_K_I.nfc`
+- Street_Fighter_6/Cards / 51_Ed `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/51_Ed.nfc`
+- Street_Fighter_6/Cards / 52_Akuma `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/52_Akuma.nfc`
+- Street_Fighter_6/Cards / 53_M_Bison `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/53_M_Bison.nfc`
+- Street_Fighter_6/Cards / 54_Terry `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/54_Terry.nfc`
+- Street_Fighter_6/Cards / 55_Mai `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/55_Mai.nfc`
+- Street_Fighter_6/Cards / 56_Elena `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/56_Elena.nfc`
+- Street_Fighter_6/Cards / 57_Sagat `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/57_Sagat.nfc`
+- Street_Fighter_6/Cards / 58_C_Viper `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/58_C_Viper.nfc`
+- Street_Fighter_6/Cards / 59_Alex `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/59_Alex.nfc`
+- Street_Fighter_6/Cards / 60_Ingrid `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Cards/60_Ingrid.nfc`
+- Street_Fighter_6 / Jamie `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Jamie.nfc`
+- Street_Fighter_6 / Kimberly `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Kimberly.nfc`
+- Street_Fighter_6 / Luke `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_6/Luke.nfc`
+- Street_Fighter_II / Ken_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_II/Ken_(Super_Smash_Bros).nfc`
+- Street_Fighter_II / Ryu_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Street_Fighter_Amiibo/Street_Fighter_II/Ryu_(Super_Smash_Bros).nfc`
 
-## Super_Mario_Cereal (1)
-- SuperMarioCereal `/ext/nfc/Amiibo/By_Game/Super_Mario_Cereal/SuperMarioCereal.nfc`
+## Super_Mario (156)
+- Dr_Mario / Dr_Mario_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Dr_Mario/Dr_Mario_(Super_Smash_Bros).nfc`
+- Mario_Sports_Superstars/Baseball / Baby_Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Baby_Luigi.nfc`
+- Mario_Sports_Superstars/Baseball / Baby_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Baby_Mario.nfc`
+- Mario_Sports_Superstars/Baseball / Birdo `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Birdo.nfc`
+- Mario_Sports_Superstars/Baseball / Boo `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Boo.nfc`
+- Mario_Sports_Superstars/Baseball / Bowser `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Bowser.nfc`
+- Mario_Sports_Superstars/Baseball / Bowser_Jr `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Bowser_Jr.nfc`
+- Mario_Sports_Superstars/Baseball / Daisy `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Daisy.nfc`
+- Mario_Sports_Superstars/Baseball / Diddy_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Diddy_Kong.nfc`
+- Mario_Sports_Superstars/Baseball / Donkey_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Donkey_Kong.nfc`
+- Mario_Sports_Superstars/Baseball / Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Luigi.nfc`
+- Mario_Sports_Superstars/Baseball / Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Mario.nfc`
+- Mario_Sports_Superstars/Baseball / Metal_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Metal_Mario.nfc`
+- Mario_Sports_Superstars/Baseball / Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Peach.nfc`
+- Mario_Sports_Superstars/Baseball / Pink_Gold_Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Pink_Gold_Peach.nfc`
+- Mario_Sports_Superstars/Baseball / Rosalina `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Rosalina.nfc`
+- Mario_Sports_Superstars/Baseball / Waluigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Waluigi.nfc`
+- Mario_Sports_Superstars/Baseball / Wario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Wario.nfc`
+- Mario_Sports_Superstars/Baseball / Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Baseball/Yoshi.nfc`
+- Mario_Sports_Superstars/Golf / Baby_Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Baby_Luigi.nfc`
+- Mario_Sports_Superstars/Golf / Baby_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Baby_Mario.nfc`
+- Mario_Sports_Superstars/Golf / Birdo `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Birdo.nfc`
+- Mario_Sports_Superstars/Golf / Boo `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Boo.nfc`
+- Mario_Sports_Superstars/Golf / Bowser `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Bowser.nfc`
+- Mario_Sports_Superstars/Golf / Bowser_Jr `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Bowser_Jr.nfc`
+- Mario_Sports_Superstars/Golf / Daisy `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Daisy.nfc`
+- Mario_Sports_Superstars/Golf / Diddy_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Diddy_Kong.nfc`
+- Mario_Sports_Superstars/Golf / Donkey_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Donkey_Kong.nfc`
+- Mario_Sports_Superstars/Golf / Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Luigi.nfc`
+- Mario_Sports_Superstars/Golf / Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Mario.nfc`
+- Mario_Sports_Superstars/Golf / Metal_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Metal_Mario.nfc`
+- Mario_Sports_Superstars/Golf / Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Peach.nfc`
+- Mario_Sports_Superstars/Golf / Pink_Gold_Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Pink_Gold_Peach.nfc`
+- Mario_Sports_Superstars/Golf / Rosalina `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Rosalina.nfc`
+- Mario_Sports_Superstars/Golf / Waluigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Waluigi.nfc`
+- Mario_Sports_Superstars/Golf / Wario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Wario.nfc`
+- Mario_Sports_Superstars/Golf / Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Golf/Yoshi.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Baby_Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Baby_Luigi.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Baby_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Baby_Mario.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Birdo `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Birdo.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Boo `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Boo.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Bowser `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Bowser.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Bowser_Jr `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Bowser_Jr.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Daisy `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Daisy.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Diddy_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Diddy_Kong.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Donkey_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Donkey_Kong.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Luigi.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Mario.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Metal_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Metal_Mario.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Peach.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Pink_Gold_Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Pink_Gold_Peach.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Rosalina `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Rosalina.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Waluigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Waluigi.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Wario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Wario.nfc`
+- Mario_Sports_Superstars/Horse_Racing / Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Horse_Racing/Yoshi.nfc`
+- Mario_Sports_Superstars/Soccer / Baby_Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Baby_Luigi.nfc`
+- Mario_Sports_Superstars/Soccer / Baby_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Baby_Mario.nfc`
+- Mario_Sports_Superstars/Soccer / Birdo `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Birdo.nfc`
+- Mario_Sports_Superstars/Soccer / Boo `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Boo.nfc`
+- Mario_Sports_Superstars/Soccer / Bowser `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Bowser.nfc`
+- Mario_Sports_Superstars/Soccer / Bowser_Jr `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Bowser_Jr.nfc`
+- Mario_Sports_Superstars/Soccer / Daisy `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Daisy.nfc`
+- Mario_Sports_Superstars/Soccer / Diddy_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Diddy_Kong.nfc`
+- Mario_Sports_Superstars/Soccer / Donkey_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Donkey_Kong.nfc`
+- Mario_Sports_Superstars/Soccer / Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Luigi.nfc`
+- Mario_Sports_Superstars/Soccer / Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Mario.nfc`
+- Mario_Sports_Superstars/Soccer / Metal_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Metal_Mario.nfc`
+- Mario_Sports_Superstars/Soccer / Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Peach.nfc`
+- Mario_Sports_Superstars/Soccer / Pink_Gold_Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Pink_Gold_Peach.nfc`
+- Mario_Sports_Superstars/Soccer / Rosalina `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Rosalina.nfc`
+- Mario_Sports_Superstars/Soccer / Waluigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Waluigi.nfc`
+- Mario_Sports_Superstars/Soccer / Wario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Wario.nfc`
+- Mario_Sports_Superstars/Soccer / Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Soccer/Yoshi.nfc`
+- Mario_Sports_Superstars/Tennis / Baby_Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Baby_Luigi.nfc`
+- Mario_Sports_Superstars/Tennis / Baby_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Baby_Mario.nfc`
+- Mario_Sports_Superstars/Tennis / Birdo `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Birdo.nfc`
+- Mario_Sports_Superstars/Tennis / Boo `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Boo.nfc`
+- Mario_Sports_Superstars/Tennis / Bowser `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Bowser.nfc`
+- Mario_Sports_Superstars/Tennis / Bowser_Jr `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Bowser_Jr.nfc`
+- Mario_Sports_Superstars/Tennis / Daisy `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Daisy.nfc`
+- Mario_Sports_Superstars/Tennis / Diddy_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Diddy_Kong.nfc`
+- Mario_Sports_Superstars/Tennis / Donkey_Kong `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Donkey_Kong.nfc`
+- Mario_Sports_Superstars/Tennis / Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Luigi.nfc`
+- Mario_Sports_Superstars/Tennis / Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Mario.nfc`
+- Mario_Sports_Superstars/Tennis / Metal_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Metal_Mario.nfc`
+- Mario_Sports_Superstars/Tennis / Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Peach.nfc`
+- Mario_Sports_Superstars/Tennis / Pink_Gold_Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Pink_Gold_Peach.nfc`
+- Mario_Sports_Superstars/Tennis / Rosalina `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Rosalina.nfc`
+- Mario_Sports_Superstars/Tennis / Waluigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Waluigi.nfc`
+- Mario_Sports_Superstars/Tennis / Wario `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Wario.nfc`
+- Mario_Sports_Superstars/Tennis / Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Sports_Superstars/Tennis/Yoshi.nfc`
+- Mario_Tennis / Waluigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Mario_Tennis/Waluigi.nfc`
+- My_Mario_Wooden_Blocks / Tsumiki_Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/My_Mario_Wooden_Blocks/Tsumiki_Luigi.nfc`
+- My_Mario_Wooden_Blocks / Tsumiki_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/My_Mario_Wooden_Blocks/Tsumiki_Mario.nfc`
+- My_Mario_Wooden_Blocks / Tsumiki_Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/My_Mario_Wooden_Blocks/Tsumiki_Peach.nfc`
+- My_Mario_Wooden_Blocks / Tsumiki_Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/My_Mario_Wooden_Blocks/Tsumiki_Yoshi.nfc`
+- Super_Mario_3D_World / Cat_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_3D_World/Cat_Mario.nfc`
+- Super_Mario_3D_World / Cat_Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_3D_World/Cat_Peach.nfc`
+- Super_Mario_Bros / 30th_Mario_Classic `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/30th_Mario_Classic.nfc`
+- Super_Mario_Bros / 30th_Mario_Modern `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/30th_Mario_Modern.nfc`
+- Super_Mario_Bros / Bowser `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Bowser.nfc`
+- Super_Mario_Bros / Bowser_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Bowser_(Super_Smash_Bros).nfc`
+- Super_Mario_Bros / Goomba `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Goomba.nfc`
+- Super_Mario_Bros / Koopa_Troopa `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Koopa_Troopa.nfc`
+- Super_Mario_Bros / Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Luigi.nfc`
+- Super_Mario_Bros / Luigi_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Luigi_(Super_Smash_Bros).nfc`
+- Super_Mario_Bros / Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario.nfc`
+- Super_Mario_Bros / Mario_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_(Super_Smash_Bros).nfc`
+- Super_Mario_Bros / Mario_Classic_Colors_Anniversary `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Classic_Colors_Anniversary.nfc`
+- Super_Mario_Bros / Mario_Gold_Edition `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Gold_Edition.nfc`
+- Super_Mario_Bros / Mario_Modern_Colors_Anniversary `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Modern_Colors_Anniversary.nfc`
+- Super_Mario_Bros / Mario_Silver_Edition `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Mario_Silver_Edition.nfc`
+- Super_Mario_Bros / Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Peach.nfc`
+- Super_Mario_Bros / Peach_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Peach_(Super_Smash_Bros).nfc`
+- Super_Mario_Bros / Piranha_Plant_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Piranha_Plant_(Super_Smash_Bros).nfc`
+- Super_Mario_Bros / Toad `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros/Toad.nfc`
+- Super_Mario_Bros_3 / Boo `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros_3/Boo.nfc`
+- Super_Mario_Bros_Wonder / Captain_Toad_and_Talking_Flower `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros_Wonder/Captain_Toad_and_Talking_Flower.nfc`
+- Super_Mario_Bros_Wonder / Elephant_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros_Wonder/Elephant_Mario.nfc`
+- Super_Mario_Bros_Wonder / Poplin_and_Prince_Florian `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Bros_Wonder/Poplin_and_Prince_Florian.nfc`
+- Super_Mario_Galaxy / Mario_and_Luma `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Galaxy/Mario_and_Luma.nfc`
+- Super_Mario_Galaxy / Rosalina `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Galaxy/Rosalina.nfc`
+- Super_Mario_Galaxy / Rosalina_and_Lumas `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Galaxy/Rosalina_and_Lumas.nfc`
+- Super_Mario_Galaxy / Rosalina_Luma_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Galaxy/Rosalina_Luma_(Super_Smash_Bros).nfc`
+- Super_Mario_Land / Daisy `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Land/Daisy.nfc`
+- Super_Mario_Land / Daisy_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Land/Daisy_(Super_Smash_Bros).nfc`
+- Super_Mario_Land_2 / Wario `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Land_2/Wario.nfc`
+- Super_Mario_Land_2 / Wario_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Land_2/Wario_(Super_Smash_Bros).nfc`
+- Super_Mario_Odyssey / Bowser_Wedding `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Odyssey/Bowser_Wedding.nfc`
+- Super_Mario_Odyssey / Mario_Wedding `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Odyssey/Mario_Wedding.nfc`
+- Super_Mario_Odyssey / Peach_Wedding `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Odyssey/Peach_Wedding.nfc`
+- Super_Mario_Sunshine / Bowser_Jr_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_Sunshine/Bowser_Jr_(Super_Smash_Bros).nfc`
+- Super_Mario_World / Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_World/Yoshi.nfc`
+- Super_Mario_World / Yoshi_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Mario_World/Yoshi_(Super_Smash_Bros).nfc`
+- Super_Nintendo_World / Daisy `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Daisy.nfc`
+- Super_Nintendo_World / Daisy_Power_Up_Band `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Daisy_Power_Up_Band.nfc`
+- Super_Nintendo_World / Diddy_Kong_Power_Up_Band `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Diddy_Kong_Power_Up_Band.nfc`
+- Super_Nintendo_World / Donkey_Kong_Power_Up_Band `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Donkey_Kong_Power_Up_Band.nfc`
+- Super_Nintendo_World / Gold_Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Gold_Mario.nfc`
+- Super_Nintendo_World / Gold_Mario_Power_Up_Band `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Gold_Mario_Power_Up_Band.nfc`
+- Super_Nintendo_World / Invicible_Mario_Power_Up_Band `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Invicible_Mario_Power_Up_Band.nfc`
+- Super_Nintendo_World / Luigi `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Luigi.nfc`
+- Super_Nintendo_World / Luigi_Power_Up_Band `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Luigi_Power_Up_Band.nfc`
+- Super_Nintendo_World / Mario `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Mario.nfc`
+- Super_Nintendo_World / Mario_Power_Up_Band `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Mario_Power_Up_Band.nfc`
+- Super_Nintendo_World / Peach `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Peach.nfc`
+- Super_Nintendo_World / Peach_Power_Up_Band `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Peach_Power_Up_Band.nfc`
+- Super_Nintendo_World / Toad `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Toad.nfc`
+- Super_Nintendo_World / Toad_Power_Up_Band `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Toad_Power_Up_Band.nfc`
+- Super_Nintendo_World / Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Yoshi.nfc`
+- Super_Nintendo_World / Yoshi_Power_Up_Band `/ext/nfc/Amiibo/By_Game/Super_Mario/Super_Nintendo_World/Yoshi_Power_Up_Band.nfc`
+- Yoshis_Woolly_World / Green_Yarn_Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Yoshis_Woolly_World/Green_Yarn_Yoshi.nfc`
+- Yoshis_Woolly_World / LightBlue_Yarn_Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Yoshis_Woolly_World/LightBlue_Yarn_Yoshi.nfc`
+- Yoshis_Woolly_World / Mega_Yarn_Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Yoshis_Woolly_World/Mega_Yarn_Yoshi.nfc`
+- Yoshis_Woolly_World / Pink_Yarn_Yoshi `/ext/nfc/Amiibo/By_Game/Super_Mario/Yoshis_Woolly_World/Pink_Yarn_Yoshi.nfc`
+- Yoshis_Woolly_World / Poochy `/ext/nfc/Amiibo/By_Game/Super_Mario/Yoshis_Woolly_World/Poochy.nfc`
 
 ## Super_Smash_Bros (97)
 - Alex `/ext/nfc/Amiibo/By_Game/Super_Smash_Bros/Alex.nfc`
@@ -1116,20 +1225,22 @@
 - Wii_Fit_Trainer `/ext/nfc/Amiibo/By_Game/Super_Smash_Bros/Wii_Fit_Trainer.nfc`
 - Wolf `/ext/nfc/Amiibo/By_Game/Super_Smash_Bros/Wolf.nfc`
 - Yoshi `/ext/nfc/Amiibo/By_Game/Super_Smash_Bros/Yoshi.nfc`
-- Young_Link `/ext/nfc/Amiibo/By_Game/Super_Smash_Bros/Young_Link_(Super_Smash_Bros).nfc`
+- Young_Link_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Super_Smash_Bros/Young_Link_(Super_Smash_Bros).nfc`
 - Zelda `/ext/nfc/Amiibo/By_Game/Super_Smash_Bros/Zelda.nfc`
 - Zero_Suit_Samus `/ext/nfc/Amiibo/By_Game/Super_Smash_Bros/Zero_Suit_Samus.nfc`
 
-## XenoBlade_Chronicles (2)
-- Mio `/ext/nfc/Amiibo/By_Game/XenoBlade_Chronicles/Mio.nfc`
-- Noah `/ext/nfc/Amiibo/By_Game/XenoBlade_Chronicles/Noah.nfc`
+## Tekken (1)
+- Kazuya_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Tekken/Kazuya_(Super_Smash_Bros).nfc`
 
-## Yoshis_Wooly_World (5)
-- Green_Yarn_Yoshi `/ext/nfc/Amiibo/By_Game/Yoshis_Wooly_World/Green_Yarn_Yoshi.nfc`
-- LightBlue_Yarn_Yoshi `/ext/nfc/Amiibo/By_Game/Yoshis_Wooly_World/LightBlue_Yarn_Yoshi.nfc`
-- Mega_Yarn_Yoshi `/ext/nfc/Amiibo/By_Game/Yoshis_Wooly_World/Mega_Yarn_Yoshi.nfc`
-- Pink_Yarn_Yoshi `/ext/nfc/Amiibo/By_Game/Yoshis_Wooly_World/Pink_Yarn_Yoshi.nfc`
-- Poochy `/ext/nfc/Amiibo/By_Game/Yoshis_Wooly_World/Poochy.nfc`
+## Wii_Fit (1)
+- Wii_Fit_Trainer_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Wii_Fit/Wii_Fit_Trainer_(Super_Smash_Bros).nfc`
+
+## Xenoblade (5)
+- Xenoblade_Chronicles / Shulk_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Xenoblade/Xenoblade_Chronicles/Shulk_(Super_Smash_Bros).nfc`
+- Xenoblade_Chronicles_2 / Mythra_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Xenoblade/Xenoblade_Chronicles_2/Mythra_(Super_Smash_Bros).nfc`
+- Xenoblade_Chronicles_2 / Pyra_(Super_Smash_Bros) `/ext/nfc/Amiibo/By_Game/Xenoblade/Xenoblade_Chronicles_2/Pyra_(Super_Smash_Bros).nfc`
+- Xenoblade_Chronicles_3 / Mio `/ext/nfc/Amiibo/By_Game/Xenoblade/Xenoblade_Chronicles_3/Mio.nfc`
+- Xenoblade_Chronicles_3 / Noah `/ext/nfc/Amiibo/By_Game/Xenoblade/Xenoblade_Chronicles_3/Noah.nfc`
 
 ## Yu_Gi_Oh_Amiibo (7)
 - Asana_Mutsuba `/ext/nfc/Amiibo/By_Game/Yu_Gi_Oh_Amiibo/Asana_Mutsuba.nfc`
@@ -1139,4 +1250,3 @@
 - Romin_Kirishima `/ext/nfc/Amiibo/By_Game/Yu_Gi_Oh_Amiibo/Romin_Kirishima.nfc`
 - Tatsuhisa_Luke_Kamijo `/ext/nfc/Amiibo/By_Game/Yu_Gi_Oh_Amiibo/Tatsuhisa_Luke_Kamijo.nfc`
 - Yuga_Ohdo `/ext/nfc/Amiibo/By_Game/Yu_Gi_Oh_Amiibo/Yuga_Ohdo.nfc`
-
