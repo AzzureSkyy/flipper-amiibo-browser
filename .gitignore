@@ -1,3 +1,5 @@
 dist/debug/
 .vscode/
 *.elf
+Flipper_SD/nfc/Amiibo-main/
+Flipper_SD/nfc/Amiibo-main.zip
