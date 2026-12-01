@@ -1,23 +1,18 @@
 Filetype: Flipper NFC device
-Version: 3
-# Nfc device type can be UID, Mifare Ultralight, Mifare Classic
+Version: 2
 Device type: NTAG215
-# UID, ATQA and SAK are common for all formats
 UID: 04 89 34 8A 5C 12 90
-ATQA: 00 44
+ATQA: 44 00
 SAK: 00
-# Mifare Ultralight specific data
-Data format version: 1
 Signature: 1B 8B A6 FD C4 84 94 74 EF B0 58 02 32 4F D0 24 8D 5B 54 EA D8 69 05 D7 FD 72 30 F0 1F D3 CC 6B
 Mifare version: 00 04 04 02 01 00 11 03
 Counter 0: 0
 Tearing 0: 00
 Counter 1: 0
 Tearing 1: 00
-Counter 2: 95
+Counter 2: 0
 Tearing 2: 00
 Pages total: 135
-Pages read: 135
 Page 0: 04 89 34 31
 Page 1: 8A 5C 12 90
 Page 2: 54 48 0F E0
@@ -153,4 +148,3 @@ Page 131: 00 00 00 04
 Page 132: 5F 00 00 00
 Page 133: A9 3D 32 99
 Page 134: 80 80 00 00
-Failed authentication attempts: 0
