@@ -25,6 +25,21 @@ Further unofficial forks or approvals in other channels are not my responsibilit
 of the User but more importantly the methods and intentions of the person altering the app.
 
 Rights Reserved:Nintendo Corporation 
+
+## Features (v1.3)
+- Browse amiibo `.nfc` files by game (folders become menus) and emulate them as NTAG215 tags.
+- Console writes are saved: owner/registration data written by the Switch is kept in the `.nfc`
+  file when you press **Back**.
+- **Reset** wipes owner data back to the untouched copy with one press.
+- On-screen status while emulating: pages changed and the console's password logins (ok/bad).
+- Works with your own dumps as well as the included library.
+- **About** entry at the bottom of the game list.
+
+## Included library
+The `.nfc` files in `Flipper_SD/nfc/Amiibo/By_Game` are cleaned: comment lines removed, trimmed to
+the standard 135 NTAG215 pages, and previous-owner data and write counters wiped so they can be
+registered fresh on a console.
+
 ## Contents
 - `FlipperApp/amiibo_browser/` - app source (`amiibo_browser.c`, `application.fam`) and built `.fap` in `dist/`.
 - `Flipper_SD/` - ready-to-copy SD card layout:
@@ -53,7 +68,8 @@ emulated tag.
 - While emulating, the screen shows **Changed N - Back saves** once the console has written
   something (N = number of data pages changed), plus **Login ok/bad**, how many times the console's
   password login succeeded or failed. If a write seems to do nothing, these two lines show whether
-  the console logged in and whether anything was written. Pressing **Back** saves only the data pages (4-129) back to the `.nfc` file. The UID,
+  the console logged in and whether anything was written.
+- Pressing **Back** saves only the data pages (4-129) back to the `.nfc` file. The UID,
   lock bytes, config/password pages, signature and the rest of the file header are never touched.
 - The first time a file is changed, an untouched copy is stored in
   `SD:/apps_data/amiibo_browser/baseline/`.
