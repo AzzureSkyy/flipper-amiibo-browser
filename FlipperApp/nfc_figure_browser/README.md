@@ -22,4 +22,4 @@ Browse NFC figure .nfc files by game and emulate them on the Flipper Zero.
   copy to both the running emulation and the .nfc file.
 - The **About** entry at the bottom of the game list shows version and credits.
 
-Not affiliated with or endorsed by Nintendo. Characters are (c) their respective owners.
+
