@@ -36,6 +36,31 @@ Rights Reserved:Nintendo Corporation
 Copy `Flipper_SD/apps` and `Flipper_SD/nfc` to the root of the Flipper SD card, then open
 **Apps > NFC > Amiibo Browser**.
 
+## Using your own amiibo dumps
+If you own physical amiibo, you can dump them yourself and use those instead of (or alongside)
+the included files:
+- Scan the figure/card/band with the Flipper's **NFC > Read** and save it. It must be read as
+  **NTAG215** with all 135 pages.
+- Copy the saved `.nfc` file into `SD:/nfc/Amiibo/By_Game/<Game>/`. Any new folder you create
+  there shows up as its own game in the app.
+- Files appear in the list by file name (underscores shown as spaces), so name them as you like.
+- If you replace a file that has already been changed in the app, also delete
+  `SD:/apps_data/amiibo_browser/baseline/` (see below) so Reset does not restore the old copy.
+
+## Reading and writing owner data
+The app behaves like a real amiibo: the console can write owner/registration data to the
+emulated tag.
+- While emulating, the screen shows **Changed - Back saves** once the console has written
+  something. Pressing **Back** saves only the data pages (4-129) back to the `.nfc` file. The UID,
+  lock bytes, config/password pages, signature and the rest of the file header are never touched.
+- The first time a file is changed, an untouched copy is stored in
+  `SD:/apps_data/amiibo_browser/baseline/`.
+- **Reset** (left button, press twice to confirm) restores that untouched copy to both the running
+  emulation and the `.nfc` file, removing ownership. If the file was never changed there is
+  nothing to restore.
+- Changes are only written to the SD card when you press **Back**, not while the console is
+  talking to the Flipper.
+
 ## Build
 ```
 pip install ufbt
