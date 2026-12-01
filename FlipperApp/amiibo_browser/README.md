@@ -12,12 +12,13 @@ Browse amiibo .nfc files by game and emulate them on the Flipper Zero.
 - Hold the Flipper to the console/reader while the emulation screen is shown.
 - **Back** stops emulation and returns to the list, remembering your position.
 - Like a real amiibo, the console can write owner/registration data to the emulated tag. If the
-  data changed, the screen shows "Changed - Back saves" and pressing **Back** writes only data
+  data changed, the screen shows "Changed N - Back saves" (N = data pages changed) and a
+  "Login ok/bad" count of the console's password logins. Pressing **Back** writes only data
   pages 4-129 of the .nfc file (UID, lock bytes, config/password pages, signature and the file
   header are never touched).
   The first time a file is changed, an untouched copy is kept in
   SD:/apps_data/amiibo_browser/baseline/.
-- **Reset** (left button, press twice to confirm) removes ownership by restoring that untouched
+- **Reset** (left button, one press) removes ownership by restoring that untouched
   copy to both the running emulation and the .nfc file.
 - The **About** entry at the bottom of the game list shows version and credits.
 

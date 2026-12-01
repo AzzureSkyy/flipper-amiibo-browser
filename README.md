@@ -50,12 +50,14 @@ the included files:
 ## Reading and writing owner data
 The app behaves like a real amiibo: the console can write owner/registration data to the
 emulated tag.
-- While emulating, the screen shows **Changed - Back saves** once the console has written
-  something. Pressing **Back** saves only the data pages (4-129) back to the `.nfc` file. The UID,
+- While emulating, the screen shows **Changed N - Back saves** once the console has written
+  something (N = number of data pages changed), plus **Login ok/bad**, how many times the console's
+  password login succeeded or failed. If a write seems to do nothing, these two lines show whether
+  the console logged in and whether anything was written. Pressing **Back** saves only the data pages (4-129) back to the `.nfc` file. The UID,
   lock bytes, config/password pages, signature and the rest of the file header are never touched.
 - The first time a file is changed, an untouched copy is stored in
   `SD:/apps_data/amiibo_browser/baseline/`.
-- **Reset** (left button, press twice to confirm) restores that untouched copy to both the running
+- **Reset** (left button, one press) restores that untouched copy to both the running
   emulation and the `.nfc` file, removing ownership. If the file was never changed there is
   nothing to restore.
 - Changes are only written to the SD card when you press **Back**, not while the console is

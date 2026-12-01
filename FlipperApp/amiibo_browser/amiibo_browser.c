@@ -9,6 +9,7 @@
 #include <nfc/nfc_device.h>
 #include <nfc/nfc_listener.h>
 #include <nfc/protocols/mf_ultralight/mf_ultralight.h>
+#include <nfc/protocols/mf_ultralight/mf_ultralight_listener.h>
 #include <stdlib.h>
 #include <string.h>
 
@@ -22,7 +23,6 @@
 #define DATA_FIRST_PAGE 4
 #define DATA_LAST_PAGE  129
 #define MAX_FILE_SIZE   16384
-#define ARM_TICKS       6
 #define BASELINE_DIR    EXT_PATH("apps_data/amiibo_browser/baseline")
 
 typedef enum {
@@ -36,11 +36,10 @@ typedef enum {
 } AppEvent;
 
 typedef enum {
-    StatusIdle,
-    StatusChanged,
-    StatusArmed,
-    StatusReset,
-} EmuStatus;
+    ResetNone,
+    ResetOk,
+    ResetFailed,
+} ResetState;
 
 typedef struct {
     char name[MAX_NAME_LEN];
@@ -73,9 +72,10 @@ typedef struct {
     char emu_label[MAX_NAME_LEN];
     bool emu_active;
     uint8_t snapshot[AMIIBO_PAGES][4];
-    uint8_t reset_armed_ticks;
-    bool just_reset;
-    EmuStatus shown_status;
+    ResetState reset_state;
+    volatile uint8_t auth_ok;
+    volatile uint8_t auth_bad;
+    uint32_t shown_sig;
 } App;
 
 static void build_menu(App* app);
@@ -129,14 +129,26 @@ static void load_entries(App* app) {
     }
 }
 
-static NfcCommand listener_callback(NfcGenericEvent event, void* context) {
-    UNUSED(event);
-    UNUSED(context);
-    return NfcCommandContinue;
-}
-
 static MfUltralightData* live_data(App* app) {
     return (MfUltralightData*)nfc_device_get_data(app->device, NfcProtocolMfUltralight);
+}
+
+// Counts the console's password logins so a failing write can be told apart from a failing login.
+static NfcCommand listener_callback(NfcGenericEvent event, void* context) {
+    App* app = context;
+    if(event.protocol == NfcProtocolMfUltralight) {
+        const MfUltralightListenerEvent* mfu = event.event_data;
+        if(mfu->type == MfUltralightListenerEventTypeAuth) {
+            const MfUltralightData* d = live_data(app);
+            bool match = memcmp(mfu->data->password.data, d->page[133].data, 4) == 0;
+            if(match) {
+                if(app->auth_ok < 99) app->auth_ok++;
+            } else if(app->auth_bad < 99) {
+                app->auth_bad++;
+            }
+        }
+    }
+    return NfcCommandContinue;
 }
 
 static void listener_begin(App* app) {
@@ -147,9 +159,22 @@ static void listener_begin(App* app) {
 static void listener_end(App* app) {
     if(app->listener) {
         nfc_listener_stop(app->listener);
+        // The listener emulates its own copy of the tag, so bring any console writes back.
+        nfc_device_set_data(
+            app->device,
+            NfcProtocolMfUltralight,
+            nfc_listener_get_data(app->listener, NfcProtocolMfUltralight));
         nfc_listener_free(app->listener);
         app->listener = NULL;
     }
+}
+
+// The tag as the console currently sees it.
+static const MfUltralightData* current_data(App* app) {
+    if(app->listener) {
+        return nfc_listener_get_data(app->listener, NfcProtocolMfUltralight);
+    }
+    return live_data(app);
 }
 
 static char* read_all(App* app, const char* path, size_t* size_out) {
@@ -282,12 +307,17 @@ static void take_snapshot(App* app) {
     }
 }
 
-static bool data_changed(App* app) {
-    const MfUltralightData* d = live_data(app);
+static size_t changed_pages(App* app) {
+    const MfUltralightData* d = current_data(app);
+    size_t count = 0;
     for(size_t pg = DATA_FIRST_PAGE; pg <= DATA_LAST_PAGE; pg++) {
-        if(memcmp(app->snapshot[pg], d->page[pg].data, 4) != 0) return true;
+        if(memcmp(app->snapshot[pg], d->page[pg].data, 4) != 0) count++;
     }
-    return false;
+    return count;
+}
+
+static bool data_changed(App* app) {
+    return changed_pages(app) > 0;
 }
 
 // Call with the listener stopped.
@@ -336,10 +366,9 @@ static void stop_emulation(App* app) {
     notification_message(app->notifications, &sequence_blink_stop);
 }
 
-static EmuStatus current_status(App* app) {
-    if(app->reset_armed_ticks > 0) return StatusArmed;
-    if(data_changed(app)) return StatusChanged;
-    return app->just_reset ? StatusReset : StatusIdle;
+static uint32_t screen_signature(App* app) {
+    return (changed_pages(app) << 16) | (app->auth_ok << 8) | app->auth_bad |
+           ((uint32_t)app->reset_state << 28);
 }
 
 static void reset_button_callback(GuiButtonType result, InputType type, void* context) {
@@ -349,28 +378,32 @@ static void reset_button_callback(GuiButtonType result, InputType type, void* co
 }
 
 static void draw_emulate_widget(App* app) {
-    static const char* const status_text[] = {
-        "Hold to reader",
-        "Changed - Back saves",
-        "Press Reset again",
-        "Owner data reset",
-    };
-    EmuStatus status = current_status(app);
-    app->shown_status = status;
+    app->shown_sig = screen_signature(app);
+    size_t changed = changed_pages(app);
+    char status[32];
+    char diag[32];
+    if(changed > 0) {
+        snprintf(status, sizeof(status), "Changed %u - Back saves", (unsigned)changed);
+    } else if(app->reset_state == ResetOk) {
+        snprintf(status, sizeof(status), "Owner data reset");
+    } else if(app->reset_state == ResetFailed) {
+        snprintf(status, sizeof(status), "Reset failed");
+    } else {
+        snprintf(status, sizeof(status), "Hold to reader");
+    }
+    snprintf(diag, sizeof(diag), "Login ok:%u bad:%u", app->auth_ok, app->auth_bad);
 
     widget_reset(app->widget);
     widget_add_string_element(
-        app->widget, 64, 2, AlignCenter, AlignTop, FontPrimary, "Emulating amiibo");
+        app->widget, 64, 0, AlignCenter, AlignTop, FontPrimary, "Emulating amiibo");
     widget_add_string_multiline_element(
-        app->widget, 64, 16, AlignCenter, AlignTop, FontSecondary, app->emu_label);
+        app->widget, 64, 13, AlignCenter, AlignTop, FontSecondary, app->emu_label);
     widget_add_string_element(
-        app->widget, 64, 40, AlignCenter, AlignTop, FontSecondary, status_text[status]);
+        app->widget, 64, 32, AlignCenter, AlignTop, FontSecondary, status);
+    widget_add_string_element(
+        app->widget, 64, 42, AlignCenter, AlignTop, FontSecondary, diag);
     widget_add_button_element(
-        app->widget,
-        GuiButtonTypeLeft,
-        status == StatusArmed ? "Sure?" : "Reset",
-        reset_button_callback,
-        app);
+        app->widget, GuiButtonTypeLeft, "Reset", reset_button_callback, app);
 }
 
 static void start_emulation(App* app, const Entry* entry) {
@@ -387,8 +420,9 @@ static void start_emulation(App* app, const Entry* entry) {
         furi_string_set(app->emu_path, file);
         take_snapshot(app);
         app->emu_active = true;
-        app->reset_armed_ticks = 0;
-        app->just_reset = false;
+        app->reset_state = ResetNone;
+        app->auth_ok = 0;
+        app->auth_bad = 0;
         listener_begin(app);
         notification_message(app->notifications, &sequence_blink_start_magenta);
         draw_emulate_widget(app);
@@ -520,16 +554,13 @@ static void build_menu(App* app) {
 static bool custom_event_callback(void* context, uint32_t event) {
     App* app = context;
     if(event != EventReset || app->current != ViewEmulate || !app->emu_active) return false;
-    if(app->reset_armed_ticks == 0) {
-        app->reset_armed_ticks = ARM_TICKS;
-    } else {
-        app->reset_armed_ticks = 0;
-        listener_end(app);
-        bool ok = reset_owner(app);
-        app->just_reset = ok;
-        notification_message(app->notifications, ok ? &sequence_success : &sequence_error);
-        listener_begin(app);
-    }
+    listener_end(app);
+    bool ok = reset_owner(app);
+    app->reset_state = ok ? ResetOk : ResetFailed;
+    app->auth_ok = 0;
+    app->auth_bad = 0;
+    notification_message(app->notifications, ok ? &sequence_success : &sequence_error);
+    listener_begin(app);
     draw_emulate_widget(app);
     return true;
 }
@@ -537,8 +568,7 @@ static bool custom_event_callback(void* context, uint32_t event) {
 static void tick_callback(void* context) {
     App* app = context;
     if(app->current != ViewEmulate || !app->emu_active) return;
-    if(app->reset_armed_ticks > 0) app->reset_armed_ticks--;
-    if(current_status(app) != app->shown_status) draw_emulate_widget(app);
+    if(screen_signature(app) != app->shown_sig) draw_emulate_widget(app);
 }
 
 static bool navigation_callback(void* context) {
