@@ -4,7 +4,7 @@
 
 </div>
 
-# Flipper NFC Figure Browser
+# Flipper Amiibo Browser
 
 A Flipper Zero app that browses amiibo `.nfc` files by game and emulates them.
 Despite the supposed MIT license anyone does not have to right to sell this
@@ -45,15 +45,15 @@ works in more than one game it is duplicated: every Smash Bros. fighter is in `S
 and also copied (as `<Name>_(Super_Smash_Bros)`) into the folder of the game it originates from.
 
 ## Contents
-- `FlipperApp/nfc_figure_browser/` - app source (`nfc_figure_browser.c`, `application.fam`) and built `.fap` in `dist/`.
+- `FlipperApp/amiibo_browser/` - app source (`amiibo_browser.c`, `application.fam`) and built `.fap` in `dist/`.
 - `Flipper_SD/` - ready-to-copy SD card layout:
-  - `apps/NFC/nfc_figure_browser.fap`
+  - `apps/NFC/amiibo_browser.fap`
 	- `nfc/Amiibo/By_Game/...`
   - `amiibo_index.csv` / `amiibo_index.md` - library index (not needed on the device)
 
 ## Install
 Copy `Flipper_SD/apps` and `Flipper_SD/nfc` to the root of the Flipper SD card, then open
-**Apps > NFC > NFC Figure Browser**.
+**Apps > NFC > Amiibo Browser**.
 
 ## Using your own amiibo dumps
 If you own physical amiibo, you can dump them yourself and use those instead of (or alongside)
@@ -64,7 +64,7 @@ the included files:
   there shows up as its own game in the app.
 - Files appear in the list by file name (underscores shown as spaces), so name them as you like.
 - If you replace a file that has already been changed in the app, also delete
-  `SD:/apps_data/nfc_figure_browser/baseline/` (see below) so Reset does not restore the old copy.
+  `SD:/apps_data/amiibo_browser/baseline/` (see below) so Reset does not restore the old copy.
 
 ## Reading and writing owner data
 The app behaves like a real amiibo: the console can write owner/registration data to the
@@ -76,7 +76,7 @@ emulated tag.
 - Pressing **Back** saves only the data pages (4-129) back to the `.nfc` file. The UID,
   lock bytes, config/password pages, signature and the rest of the file header are never touched.
 - The first time a file is changed, an untouched copy is stored in
-  `SD:/apps_data/nfc_figure_browser/baseline/`.
+  `SD:/apps_data/amiibo_browser/baseline/`.
 - **Reset** (left button, one press) restores that untouched copy to both the running
   emulation and the `.nfc` file, removing ownership. If the file was never changed there is
   nothing to restore.
@@ -86,7 +86,7 @@ emulated tag.
 ## Build
 ```
 pip install ufbt
-cd FlipperApp/nfc_figure_browser
+cd FlipperApp/amiibo_browser
 ufbt          # build
 ufbt launch   # install and run over USB
 ```
